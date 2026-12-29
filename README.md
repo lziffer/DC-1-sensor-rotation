@@ -25,7 +25,7 @@ The plugin is designed for Android devices with an accelerometer and a native po
 
 ## Installation
 
-1. Download or clone this repository.
+1. Download latest release.
 2. Completely exit KOReader.
 3. Remove or disable any other automatic rotation plugins or rotation patches to avoid conflicts.
 4. Copy the entire `dc1rotation.koplugin` folder into your KOReader `plugins` directory.
