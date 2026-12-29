@@ -19,5 +19,5 @@ It is intended for a naturally portrait device. If the two landscape modes
 are reversed, exit KOReader, change SWAP_LANDSCAPE to true in main.lua and
 restart. It does not honor Android's global rotation lock, and automatic
 two-column profiles are not implemented here.
-The code has not been tested on the actual DC-1.
+The code has been tested on the actual Daylight DC-1.
 For errors, search crash.log for "DC1 rotation".
